@@ -1,0 +1,6 @@
+# Pasta de configuração do VSCode
+.vscode/
+
+# Binários gerados pelo Makefile
+bin/
+git
